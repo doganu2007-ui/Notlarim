@@ -1,8 +1,8 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
+        android:allowBackup="true"
         android:label="Notlarım"
         android:theme="@android:style/Theme.Material.NoActionBar">
 
@@ -17,6 +17,7 @@
             </intent-filter>
 
         </activity>
+
     </application>
 
 </manifest>
